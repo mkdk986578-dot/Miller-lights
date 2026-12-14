@@ -1,0 +1,14 @@
+{
+  "name": "miller-lights-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Miller Lights architectural lighting website with WhatsApp Click-to-Chat enquiries",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/whatsapp-enquiry.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,2763 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Miller Lights</title>
+    <meta
+      name="description"
+      content="Discover Miller Lights, delivering architectural lighting solutions with a focus on quality, design, and professional lighting applications."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://millerlights.in/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Miller Lights" />
+    <meta
+      property="og:title"
+      content="Miller Lights"
+    />
+    <meta
+      property="og:description"
+      content="Discover Miller Lights, delivering architectural lighting solutions with a focus on quality, design, and professional lighting applications."
+    />
+    <meta property="og:url" content="https://millerlights.in/" />
+    <meta property="og:image" content="https://millerlights.in/logo/miller-lights-hero-logo.webp" />
+    <meta property="og:image:alt" content="Miller Lights architectural lighting logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Miller Lights"
+    />
+    <meta
+      name="twitter:description"
+      content="Discover Miller Lights, delivering architectural lighting solutions with a focus on quality, design, and professional lighting applications."
+    />
+    <meta name="twitter:image" content="https://millerlights.in/logo/miller-lights-hero-logo.webp" />
+    <meta name="twitter:image:alt" content="Miller Lights architectural lighting logo" />
+    <link rel="icon" href="favicon.ico" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://millerlights.in/#organization",
+            "name": "Miller Lights",
+            "url": "https://millerlights.in/",
+            "logo": "https://millerlights.in/logo/miller-lights-logo.webp",
+            "email": "contact@millerlights.in",
+            "telephone": "+918754933179"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://millerlights.in/#website",
+            "url": "https://millerlights.in/",
+            "name": "Miller Lights",
+            "publisher": {
+              "@id": "https://millerlights.in/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://millerlights.in/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What are architectural lighting solutions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Architectural lighting integrates functional illumination with building design—covering indoor ceiling and pendant fixtures, outdoor facade lighting, and linear LED strip lighting tailored to residential, hospitality, commercial, and industrial spaces."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between indoor and outdoor lighting?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Indoor lighting focuses on interior ambiance, task illumination, and ceiling integration (such as COB lights, surface lights, and pendants), while outdoor lighting is engineered for building facades, landscapes, and exterior environments."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where can LED strip lights be used?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "LED strip lights are used in ceiling coves, architectural recesses, shelving, staircases, hospitality lobbies, retail displays, and linear accent installations."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can customers enquire about lighting products or request a catalogue?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can browse our Indoor Lights, Outdoor Lights, and Strip Lights catalogues directly online or submit a project enquiry through our Contact Us form to connect with our team via WhatsApp or email."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What lighting solutions are suitable for commercial projects?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "For commercial offices, hotels, hospitals, retail spaces, and industrial facilities, Miller Lights offers indoor architectural fixtures, high-efficiency linear strip lighting, and exterior facade lighting solutions."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="preload" as="image" href="Assets/surface-light.png" />
+    <link rel="preload" as="image" href="Assets/miller-logo.png" />
+
+    <style>
+      body.loader-active {
+        overflow: hidden;
+      }
+      #miller-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 20000;
+        background: #02082b;
+      }
+      .ml-loader__sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+    </style>
+  </head>
+
+  <body class="loader-active">
+    <div
+      id="miller-loader"
+      class="ml-loader"
+      data-state="loading"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Loading Miller Lights"
+    >
+      <!-- Animated dark navy cinematic background -->
+      <div class="ml-loader__bg" aria-hidden="true">
+        <div class="ml-loader__ambient"></div>
+
+        <svg
+          class="ml-loader__waves"
+          viewBox="0 0 1440 900"
+          preserveAspectRatio="xMidYMid slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="ml-wave-fill-tl" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0d47d9" stop-opacity="0.45" />
+              <stop offset="55%" stop-color="#07227a" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#02082b" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="ml-wave-fill-br" x1="1" y1="1" x2="0" y2="0">
+              <stop offset="0%" stop-color="#0f54e8" stop-opacity="0.44" />
+              <stop offset="55%" stop-color="#06227a" stop-opacity="0.20" />
+              <stop offset="100%" stop-color="#02082b" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient
+              id="ml-ribbon-stroke-tl"
+              x1="0"
+              y1="1"
+              x2="1"
+              y2="0"
+            >
+              <stop offset="0%" stop-color="#0c55ff" stop-opacity="0.1" />
+              <stop offset="45%" stop-color="#2ea8ff" stop-opacity="0.88" />
+              <stop offset="100%" stop-color="#6ae2ff" stop-opacity="0.05" />
+            </linearGradient>
+            <linearGradient
+              id="ml-ribbon-stroke-br"
+              x1="0"
+              y1="1"
+              x2="1"
+              y2="0"
+            >
+              <stop offset="0%" stop-color="#1982ff" stop-opacity="0.08" />
+              <stop offset="50%" stop-color="#35baff" stop-opacity="0.92" />
+              <stop offset="100%" stop-color="#0d48d8" stop-opacity="0.12" />
+            </linearGradient>
+            <filter
+              id="ml-glow-soft"
+              x="-15%"
+              y="-15%"
+              width="130%"
+              height="130%"
+            >
+              <feGaussianBlur stdDeviation="5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Upper-left flowing wave ribbon -->
+          <g class="ml-loader__wave-tl">
+            <path
+              d="M-40 310 C110 265, 225 140, 395 0 L-40 0 Z"
+              fill="url(#ml-wave-fill-tl)"
+            />
+            <path
+              d="M-30 335 C120 278, 255 152, 435 -20"
+              stroke="url(#ml-ribbon-stroke-tl)"
+              stroke-width="2.6"
+              filter="url(#ml-glow-soft)"
+            />
+            <path
+              d="M-20 385 C160 325, 345 190, 560 -20"
+              stroke="url(#ml-ribbon-stroke-tl)"
+              stroke-width="1.2"
+              stroke-opacity="0.45"
+            />
+          </g>
+
+          <!-- Lower-right flowing wave ribbon -->
+          <g class="ml-loader__wave-br">
+            <path
+              d="M980 900 C1155 760, 1270 540, 1480 410 L1480 900 Z"
+              fill="url(#ml-wave-fill-br)"
+            />
+            <path
+              d="M945 920 C1130 765, 1265 550, 1480 405"
+              stroke="url(#ml-ribbon-stroke-br)"
+              stroke-width="2.6"
+              filter="url(#ml-glow-soft)"
+            />
+            <path
+              d="M1040 920 C1210 790, 1320 620, 1480 490"
+              stroke="url(#ml-ribbon-stroke-br)"
+              stroke-width="1.3"
+              stroke-opacity="0.42"
+            />
+          </g>
+        </svg>
+
+        <!-- Slowly moving blue energy streaks -->
+        <div class="ml-loader__streaks">
+          <span class="ml-loader__streak ml-loader__streak--1"></span>
+          <span class="ml-loader__streak ml-loader__streak--2"></span>
+          <span class="ml-loader__streak ml-loader__streak--3"></span>
+        </div>
+
+        <!-- Subtle glowing particles along outer waves -->
+        <div class="ml-loader__particles">
+          <span class="ml-loader__particle ml-loader__particle--1"></span>
+          <span class="ml-loader__particle ml-loader__particle--2"></span>
+          <span class="ml-loader__particle ml-loader__particle--3"></span>
+          <span class="ml-loader__particle ml-loader__particle--4"></span>
+          <span class="ml-loader__particle ml-loader__particle--5"></span>
+          <span class="ml-loader__particle ml-loader__particle--6"></span>
+          <span class="ml-loader__particle ml-loader__particle--7"></span>
+          <span class="ml-loader__particle ml-loader__particle--8"></span>
+          <span class="ml-loader__particle ml-loader__particle--9"></span>
+          <span class="ml-loader__particle ml-loader__particle--10"></span>
+        </div>
+
+        <!-- Subtle reflective blue floor horizon -->
+        <div class="ml-loader__floor">
+          <div class="ml-loader__floor-rings"></div>
+        </div>
+      </div>
+
+      <!-- Foreground centered cinematic stack -->
+      <div class="ml-loader__layout">
+        <!-- 1. Swinging Pendant / Surface Light -->
+        <div class="ml-loader__stage" aria-hidden="true">
+          <div class="ml-loader__lamp-halo"></div>
+          <img
+            class="ml-loader__lamp"
+            src="Assets/surface-light.png"
+            alt=""
+            width="1152"
+            height="768"
+            decoding="async"
+            fetchpriority="high"
+            draggable="false"
+          />
+          <div class="ml-loader__lamp-sheen"></div>
+          <div class="ml-loader__aperture-off"></div>
+          <div class="ml-loader__aperture"></div>
+          <div class="ml-loader__beam">
+            <div class="ml-loader__beam-rays"></div>
+          </div>
+        </div>
+
+        <!-- 2. Dim Official MILLER LIGHTS Logo -->
+        <div class="ml-loader__logo-wrap">
+          <img
+            class="ml-loader__logo"
+            src="Assets/miller-logo.png"
+            alt="Miller Lights - Architecture Lights"
+            width="768"
+            height="768"
+            decoding="async"
+            fetchpriority="high"
+            draggable="false"
+          />
+          <div class="ml-loader__logo-flare" aria-hidden="true"></div>
+        </div>
+
+        <!-- 3. Delivery Runner + Striped Progress Bar + Text -->
+        <div class="ml-loader__group">
+          <div class="ml-loader__runner-track" aria-hidden="true">
+            <div class="ml-delivery">
+              <svg
+                class="ml-delivery__svg"
+                viewBox="0 0 116 96"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient
+                    id="ml-speed-grad"
+                    gradientUnits="userSpaceOnUse"
+                    x1="2"
+                    y1="0"
+                    x2="38"
+                    y2="0"
+                  >
+                    <stop offset="0%" stop-color="#22dcff" stop-opacity="0" />
+                    <stop
+                      offset="100%"
+                      stop-color="#3aeaff"
+                      stop-opacity="0.82"
+                    />
+                  </linearGradient>
+                </defs>
+
+                <!-- Motion speed lines behind runner -->
+                <g
+                  class="ml-delivery__speed"
+                  stroke="url(#ml-speed-grad)"
+                  stroke-linecap="round"
+                >
+                  <line x1="6" y1="26" x2="38" y2="26" stroke-width="1.6" />
+                  <line x1="2" y1="38" x2="34" y2="38" stroke-width="2" />
+                  <line x1="10" y1="50" x2="36" y2="50" stroke-width="1.6" />
+                  <line x1="16" y1="62" x2="37" y2="62" stroke-width="1.4" />
+                </g>
+
+                <!-- Delivery character silhouette + parcel -->
+                <g class="ml-delivery__character">
+                  <!-- Back leg -->
+                  <g class="ml-delivery__leg ml-delivery__leg--back">
+                    <path
+                      d="M56 57 L48 73 L38 80 L41 85 L54 77 L61 60 Z"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M37 80 L43 86 L34 89 C32 89 31 86 33 84 Z"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="1.9"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+
+                  <!-- Front leg -->
+                  <g class="ml-delivery__leg ml-delivery__leg--front">
+                    <path
+                      d="M60 57 L68 72 L67 87 L73 87 L75 70 L66 56 Z"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M66 87 L79 87 C81 87 82 91 79 92 L65 92 Z"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="1.9"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+
+                  <!-- Torso, head & courier cap -->
+                  <g class="ml-delivery__torso">
+                    <path
+                      d="M53 34 C57 31 65 32 68 38 L66 58 L52 57 C49 49 50 40 53 34 Z"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="2.1"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M54 38 L46 47 L51 51 L57 44"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle
+                      cx="63"
+                      cy="22"
+                      r="8.5"
+                      fill="#041042"
+                      stroke="#28e0ff"
+                      stroke-width="2.1"
+                    />
+                    <path
+                      d="M54 19 C54 11.5 60 8 67 9 C71 9.5 73 13 73 17 L81 18.5 C82 19 81 21 78 21 L54 19 Z"
+                      fill="#05134b"
+                      stroke="#3aeaff"
+                      stroke-width="2"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+
+                  <!-- Front arm & parcel box -->
+                  <g class="ml-delivery__parcel">
+                    <rect
+                      x="69"
+                      y="38"
+                      width="25"
+                      height="22"
+                      rx="2.5"
+                      fill="#06154e"
+                      stroke="#45ecff"
+                      stroke-width="2.1"
+                    />
+                    <line
+                      x1="72"
+                      y1="43"
+                      x2="91"
+                      y2="43"
+                      stroke="#28e0ff"
+                      stroke-width="1.2"
+                      stroke-opacity="0.65"
+                    />
+                    <path
+                      d="M77.5 55 L77.5 47.5 L81.5 52 L85.5 47.5 L85.5 55"
+                      stroke="#78f4ff"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M62 39 L69 49 L76 51"
+                      fill="none"
+                      stroke="#28e0ff"
+                      stroke-width="4.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M62 39 L69 49 L76 51"
+                      fill="none"
+                      stroke="#041042"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </g>
+                </g>
+              </svg>
+              <div class="ml-delivery__contact-glow"></div>
+            </div>
+          </div>
+
+          <div class="ml-loader__bar" aria-hidden="true">
+            <div class="ml-loader__bar-inner">
+              <div class="ml-loader__bar-track-stripes"></div>
+              <div id="loader-progress" class="ml-loader__bar-fill">
+                <div class="ml-loader__bar-fill-stripes"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="loader-status" class="ml-loader__status" aria-hidden="true">
+            LOADING... 0%
+          </div>
+          <div class="ml-loader__wait" aria-hidden="true">PLEASE WAIT...</div>
+          <progress
+            id="loader-native-progress"
+            class="ml-loader__sr-only"
+            max="100"
+            value="0"
+            aria-label="Loading Miller Lights"
+          ></progress>
+          <span
+            id="loader-sr-status"
+            class="ml-loader__sr-only"
+            role="status"
+            aria-live="polite"
+            >Loading Miller Lights</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg bright-navbar sticky-top">
+      <div class="container-fluid navbar-container">
+        <!-- Logo -->
+        <a href="#home" class="navbar-brand bright-logo">
+          <img src="logo/miller-lights-logo.webp" alt="Miller Lights logo" height="60" width="60" />
+
+          <div class="logo-text">
+            <span class="logo-title">Miller Lights</span>
+            <span class="logo-subtitle"> Architecture lights </span>
+          </div>
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <!-- Navigation -->
+          <ul class="navbar-nav ms-auto bright-menu">
+            <li class="nav-item">
+              <a href="#home" class="nav-link"> Home </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#about" class="nav-link"> About Us </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#project" class="nav-link"> Project </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#catalogue" class="nav-link"> Catalogue </a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#contact" class="nav-link"> Contact Us </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =========================
+     HOME / HERO SECTION
+========================= -->
+
+    <section id="home" class="miller-home">
+      <!-- Animated Architectural Lighting Background -->
+      <div class="home-bg-beams" aria-hidden="true">
+        <div class="home-beam home-beam-1"></div>
+        <div class="home-beam home-beam-2"></div>
+        <div class="home-ambient-orb home-ambient-orb-blue"></div>
+        <div class="home-ambient-orb home-ambient-orb-gold"></div>
+        <svg
+          class="home-wave-svg home-wave-top"
+          viewBox="0 0 1440 420"
+          fill="none"
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <filter
+              id="heroWaveGlowTop"
+              x="-10%"
+              y="-30%"
+              width="120%"
+              height="160%"
+            >
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <linearGradient id="heroWaveTop" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#48b2ff" stop-opacity="1" />
+              <stop offset="22%" stop-color="#ffb84d" stop-opacity="0.95" />
+              <stop offset="55%" stop-color="#2274ff" stop-opacity="0.5" />
+              <stop offset="100%" stop-color="#0b2f8a" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient
+              id="heroWaveTopSub"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="0%"
+            >
+              <stop offset="0%" stop-color="#3894ff" stop-opacity="0.72" />
+              <stop offset="48%" stop-color="#4ba3ff" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#0b2f8a" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path
+            class="wave-stroke-1"
+            d="M-40 150 C 240 -5, 620 210, 1480 28"
+            stroke="url(#heroWaveTop)"
+            stroke-width="3"
+            filter="url(#heroWaveGlowTop)"
+          />
+          <path
+            class="wave-stroke-2"
+            d="M-40 215 C 310 65, 760 265, 1480 105"
+            stroke="url(#heroWaveTopSub)"
+            stroke-width="1.5"
+          />
+        </svg>
+        <svg
+          class="home-wave-svg home-wave-bottom"
+          viewBox="0 0 1440 420"
+          fill="none"
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <filter
+              id="heroWaveGlowBottom"
+              x="-10%"
+              y="-30%"
+              width="120%"
+              height="160%"
+            >
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <linearGradient
+              id="heroWaveBottom"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="0%"
+            >
+              <stop offset="0%" stop-color="#0b2f8a" stop-opacity="0" />
+              <stop offset="35%" stop-color="#1e6dff" stop-opacity="0.55" />
+              <stop offset="70%" stop-color="#ffb84d" stop-opacity="0.95" />
+              <stop offset="100%" stop-color="#48b2ff" stop-opacity="1" />
+            </linearGradient>
+          </defs>
+          <path
+            class="wave-stroke-3"
+            d="M-40 375 C 420 205, 960 385, 1480 220"
+            stroke="url(#heroWaveBottom)"
+            stroke-width="3"
+            filter="url(#heroWaveGlowBottom)"
+          />
+          <path
+            class="wave-stroke-4"
+            d="M120 420 C 560 275, 1020 400, 1480 290"
+            stroke="url(#heroWaveTopSub)"
+            stroke-width="1.5"
+          />
+        </svg>
+      </div>
+
+      <div class="container-fluid px-4 px-lg-5 home-container">
+        <div class="row align-items-center home-hero-row">
+          <!-- LEFT CONTENT -->
+          <div class="col-lg-6 col-md-12">
+            <div class="home-content">
+              <div class="home-label reveal">
+                <span></span>
+                ARCHITECTURAL LIGHTING
+              </div>
+
+              <h1 class="home-title reveal">
+                MILLER LIGHTS<br />
+                <span>ARCHITECTURE</span><br />
+                <span class="gold-text">LIGHTING.</span>
+              </h1>
+
+              <p class="home-description reveal">
+                We create refined architectural lighting solutions that
+                transform spaces through light, shadow and atmosphere.
+              </p>
+
+              <div class="home-actions reveal">
+                <a href="#project" class="hero-cta-btn">
+                  <span>Explore Our Projects</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path
+                      d="M4 10H16M16 10L11 5M16 10L11 15"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT LOGO SHOWCASE -->
+          <div class="col-lg-6 col-md-12">
+            <div class="home-visual reveal">
+              <div class="hero-logo-stage">
+                <img
+                  src="logo/miller-lights-hero-logo.webp"
+                  alt="Miller Lights Architecture Lights"
+                  class="hero-light-image"
+                  width="700"
+                  height="700"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+      </div>
+
+      <script>
+        (function () {
+          const homeSection = document.getElementById("home");
+          if (!homeSection) return;
+          const revealElements = homeSection.querySelectorAll(".reveal");
+          const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)",
+          ).matches;
+
+          if (reduceMotion || !("IntersectionObserver" in window)) {
+            revealElements.forEach(function (el) {
+              el.classList.add("show");
+            });
+            return;
+          }
+
+          const revealObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("show");
+                  revealObserver.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 },
+          );
+
+          revealElements.forEach(function (element) {
+            revealObserver.observe(element);
+          });
+        })();
+      </script>
+    </section>
+
+    <!-- ================= ABOUT US SECTION ================= -->
+
+    <section class="miller-about" id="about">
+      <!-- Decorative background elements -->
+      <div class="about-glow about-glow-one"></div>
+      <div class="about-glow about-glow-two"></div>
+
+      <div class="container">
+        <!-- Section Heading -->
+        <div class="row mb-5">
+          <div class="col-12 text-center">
+            <div class="about-label js-about-item">
+              <span></span>
+              ABOUT US
+              <span></span>
+            </div>
+
+            <h2 class="about-heading js-about-item">
+              Where Quality Meets
+              <span> Brilliant Lighting</span>
+            </h2>
+
+            <p class="about-intro js-about-item">
+              Thoughtfully designed lighting solutions for modern residential,
+              commercial and architectural spaces.
+            </p>
+          </div>
+        </div>
+
+        <!-- Main About Content -->
+        <div class="row align-items-center g-5">
+          <!-- Left Image Area -->
+          <div class="col-lg-6">
+            <div class="about-visual js-about-left">
+              <!-- Replace this image with client supplied imagery -->
+              <img
+                src="About/about-us-architectural-lighting.webp"
+                alt="Miller Lights architectural lighting showcase"
+                class="img-fluid"
+                width="1000"
+                height="667"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <!-- Image Overlay -->
+              <div class="visual-overlay"></div>
+
+              <!-- Floating Location Card -->
+              <div class="location-card location-mumbai">
+                <div class="location-icon">
+                  <i class="bi bi-building"></i>
+                </div>
+
+                <div>
+                  <small>Manufacturing Unit</small>
+                  <strong>Mumbai</strong>
+                </div>
+              </div>
+
+              <!-- Second Location Card -->
+              <div class="location-card location-tiruppur">
+                <div class="location-icon">
+                  <i class="bi bi-tools"></i>
+                </div>
+
+                <div>
+                  <small>Assembly Unit</small>
+                  <strong>Tiruppur</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-lg-6">
+            <div class="about-content js-about-right">
+              <div class="content-number">01</div>
+
+              <h3>
+                Miller Lights makes
+                <span>spaces stand out.</span>
+              </h3>
+
+              <p>
+                Miller Lights is an architecture lighting company focused on
+                delivering thoughtfully designed lighting solutions for modern
+                residential, commercial and architectural spaces.
+              </p>
+
+              <p>
+                With a manufacturing unit in <strong>Mumbai</strong> and an
+                assembly unit in <strong>Tiruppur</strong>, we combine product
+                capability, quality-focused assembly and project-oriented
+                service.
+              </p>
+
+              <p>
+                Our approach is centred on creating lighting solutions designed
+                to enhance spaces with precision, performance and visual impact.
+              </p>
+
+              <!-- Location Information -->
+              <div class="row about-location-row g-3 mt-4">
+                <div class="col-sm-6">
+                  <div class="about-location-box">
+                    <div class="location-symbol">
+                      <i class="bi bi-geo-alt"></i>
+                    </div>
+
+                    <div>
+                      <span>Manufacturing</span>
+                      <h5>Mumbai</h5>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6">
+                  <div class="about-location-box">
+                    <div class="location-symbol">
+                      <i class="bi bi-gear"></i>
+                    </div>
+
+                    <div>
+                      <span>Assembly</span>
+                      <h5>Tiruppur</h5>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Highlight -->
+              <div class="about-highlight mt-4">
+                <div class="highlight-line"></div>
+
+                <p>
+                  <i class="bi bi-lightbulb"></i>
+                  Lighting solutions designed with precision, performance and
+                  visual impact.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const aboutElements = document.querySelectorAll(
+            ".js-about-item, .js-about-left, .js-about-right",
+          );
+
+          const aboutObserver = new IntersectionObserver(
+            function (entries, observer) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("about-show");
+
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            {
+              threshold: 0.15,
+            },
+          );
+
+          aboutElements.forEach(function (element, index) {
+            element.style.transitionDelay = index * 0.12 + "s";
+
+            aboutObserver.observe(element);
+          });
+        });
+      </script>
+    </section>
+
+    <!-- =========================================================
+     PROJECTS SECTION
+========================================================= -->
+
+    <section class="miller-projects" id="project">
+      <!-- Subtle Architectural Background Effects -->
+      <div class="projects-bg-grid" aria-hidden="true"></div>
+      <div
+        class="projects-light-streak projects-light-streak-1"
+        aria-hidden="true"
+      ></div>
+      <div
+        class="projects-light-streak projects-light-streak-2"
+        aria-hidden="true"
+      ></div>
+      <div class="projects-orb projects-orb-one" aria-hidden="true"></div>
+      <div class="projects-orb projects-orb-two" aria-hidden="true"></div>
+      <div class="projects-horizon-glow" aria-hidden="true"></div>
+
+      <div class="container-fluid px-4 px-lg-5 projects-inner">
+        <!-- Compact Hero Header -->
+        <div class="projects-hero-row project-reveal">
+          <div class="projects-hero-left">
+            <div class="projects-eyebrow">
+              <span></span>
+              OUR PROJECTS
+            </div>
+            <h2 class="projects-title">
+              Miller Lights turns<br />
+              <span>ideas to better spaces</span>
+            </h2>
+          </div>
+
+          <div class="projects-hero-right">
+            <p class="projects-description">
+              Explore selected lighting projects that demonstrate thoughtful
+              design, precision and visual impact across residential, commercial
+              and architectural spaces.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project Statistics Row -->
+        <div
+          class="project-statistics project-reveal"
+          aria-label="Project statistics"
+        >
+          <div class="project-stat">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect
+                  x="7"
+                  y="16"
+                  width="12"
+                  height="25"
+                  rx="1.5"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                />
+                <rect
+                  x="23"
+                  y="8"
+                  width="18"
+                  height="33"
+                  rx="1.5"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                />
+                <path
+                  d="M11 22H15M11 28H15M11 34H15"
+                  stroke="#ff7300"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M28 15H36M28 21H36M28 27H36M28 33H36"
+                  stroke="#ff7300"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M4 41H44"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number">
+                <span class="counter-number" data-target="150">0</span
+                ><span class="stat-suffix">+</span>
+              </div>
+              <p>PROJECTS</p>
+            </div>
+          </div>
+
+          <div class="project-stat">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M24 40C24 40 8 30.2 8 18.5C8 13.5 11.9 9.5 16.8 9.5C19.8 9.5 22.4 11 24 13.3C25.6 11 28.2 9.5 31.2 9.5C36.1 9.5 40 13.5 40 18.5C40 30.2 24 40 24 40Z"
+                  stroke="#ff7300"
+                  stroke-width="2.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number">
+                <span class="counter-number" data-target="100">0</span
+                ><span class="stat-suffix">%</span>
+              </div>
+              <p>CLIENT SATISFACTION</p>
+            </div>
+          </div>
+
+          <div class="project-stat">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M11 25V23C11 15.82 16.82 10 24 10C31.18 10 37 15.82 37 23V25"
+                  stroke="#ff7300"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="8"
+                  y="22"
+                  width="6"
+                  height="12"
+                  rx="3"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                />
+                <rect
+                  x="34"
+                  y="22"
+                  width="6"
+                  height="12"
+                  rx="3"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                />
+                <path
+                  d="M37 33V35.5C37 38 35 40 32.5 40H26"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+                <circle cx="24" cy="40" r="2.5" fill="#ff7300" />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number">
+                <span class="counter-number" data-target="24">0</span
+                ><span class="stat-suffix">/7</span>
+              </div>
+              <p>ENQUIRY ACCESS</p>
+            </div>
+          </div>
+
+          <div class="project-stat">
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path
+                  d="M24 39C24 39 36 28.2 36 18.5C36 11.87 30.63 6.5 24 6.5C17.37 6.5 12 11.87 12 18.5C12 28.2 24 39 24 39Z"
+                  stroke="#ff7300"
+                  stroke-width="2.6"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="24"
+                  cy="18.5"
+                  r="4.5"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                />
+                <path
+                  d="M14 42H34"
+                  stroke="#ff7300"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="stat-content">
+              <div class="stat-number">
+                <span class="counter-number" data-target="1">0</span>
+              </div>
+              <p>LOCATIONS</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="project-claim-note project-reveal">
+          *Service claims apply as per client eligibility criteria.
+        </p>
+
+        <!-- 6-Category Architectural Lighting Gallery -->
+        <div class="project-gallery-stage project-reveal">
+          <button
+            class="project-arrow project-arrow-prev"
+            id="prevProject"
+            type="button"
+            aria-label="Previous project category"
+          >
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M15 6L9 12L15 18"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <div class="project-slider-wrapper">
+            <div class="project-slider" id="projectSlider">
+              <!-- 01 -->
+              <article class="project-slide is-active" data-index="0">
+                <div class="project-image-box">
+                  <img
+                    src="Project/luxury-hotel-lighting.webp"
+                    alt="Luxury Hotels and Hospitality Lighting"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-number">01</span>
+                  <div class="project-info">
+                    <h3>Luxury Hotels &amp; Hospitality</h3>
+                    <span class="project-tag"
+                      >Facade &amp; Lobby Illumination</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <!-- 02 -->
+              <article class="project-slide" data-index="1">
+                <div class="project-image-box">
+                  <img
+                    src="Project/residential-villa-lighting.webp"
+                    alt="Residential Houses and Villas Lighting"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-number">02</span>
+                  <div class="project-info">
+                    <h3>Residential Houses &amp; Villas</h3>
+                    <span class="project-tag">Warm Architectural Living</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 03 -->
+              <article class="project-slide" data-index="2">
+                <div class="project-image-box">
+                  <img
+                    src="Project/healthcare-building-lighting.webp"
+                    alt="Hospitals and Healthcare Buildings Lighting"
+                    width="900"
+                    height="506"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-number">03</span>
+                  <div class="project-info">
+                    <h3>Hospitals &amp; Healthcare Buildings</h3>
+                    <span class="project-tag">Precision Clinical Exterior</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 04 -->
+              <article class="project-slide" data-index="3">
+                <div class="project-image-box">
+                  <img
+                    src="Project/industrial-factory-lighting.webp"
+                    alt="Factories and Industrial Spaces Lighting"
+                    width="900"
+                    height="506"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-number">04</span>
+                  <div class="project-info">
+                    <h3>Factories &amp; Industrial Spaces</h3>
+                    <span class="project-tag">High-Bay LED Efficiency</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 05 -->
+              <article class="project-slide" data-index="4">
+                <div class="project-image-box">
+                  <img
+                    src="Project/commercial-office-lighting.webp"
+                    alt="Commercial Buildings and Office Spaces Lighting"
+                    width="900"
+                    height="506"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-number">05</span>
+                  <div class="project-info">
+                    <h3>Commercial Buildings &amp; Office Spaces</h3>
+                    <span class="project-tag">Linear Corporate Facades</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 06 -->
+              <article class="project-slide" data-index="5">
+                <div class="project-image-box">
+                  <img
+                    src="Project/restaurant-retail-lighting.webp"
+                    alt="Restaurants, Retail and Interior Spaces Lighting"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-number">06</span>
+                  <div class="project-info">
+                    <h3>Restaurants, Retail &amp; Interior Spaces</h3>
+                    <span class="project-tag"
+                      >Ambient Dining &amp; Display</span
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            class="project-arrow project-arrow-next"
+            id="nextProject"
+            type="button"
+            aria-label="Next project category"
+          >
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M9 6L15 12L9 18"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Gallery Pagination Dots & Progress -->
+        <div class="project-controls project-reveal">
+          <div
+            class="project-dots"
+            id="projectDots"
+            role="tablist"
+            aria-label="Project category pagination"
+          >
+            <button
+              class="project-dot is-active"
+              type="button"
+              data-slide="0"
+              aria-label="Category 1: Luxury Hotels and Hospitality"
+            ></button>
+            <button
+              class="project-dot"
+              type="button"
+              data-slide="1"
+              aria-label="Category 2: Residential Houses and Villas"
+            ></button>
+            <button
+              class="project-dot"
+              type="button"
+              data-slide="2"
+              aria-label="Category 3: Hospitals and Healthcare Buildings"
+            ></button>
+            <button
+              class="project-dot"
+              type="button"
+              data-slide="3"
+              aria-label="Category 4: Factories and Industrial Spaces"
+            ></button>
+            <button
+              class="project-dot"
+              type="button"
+              data-slide="4"
+              aria-label="Category 5: Commercial Buildings and Office Spaces"
+            ></button>
+            <button
+              class="project-dot"
+              type="button"
+              data-slide="5"
+              aria-label="Category 6: Restaurants, Retail and Interior Spaces"
+            ></button>
+          </div>
+          <div class="project-counter-pill" aria-live="polite">
+            <span id="projectCurrent">01</span>
+            <span class="project-counter-sep">/</span>
+            <span id="projectTotal">06</span>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const projectSection = document.getElementById("project");
+          if (!projectSection) return;
+
+          const prefersReducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)",
+          ).matches;
+
+          /* =====================================================
+       SCROLL REVEAL ANIMATION
+    ===================================================== */
+          const projectReveals =
+            projectSection.querySelectorAll(".project-reveal");
+          if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+            projectReveals.forEach(function (el) {
+              el.classList.add("is-visible");
+            });
+          } else {
+            const revealObserver = new IntersectionObserver(
+              function (entries) {
+                entries.forEach(function (entry) {
+                  if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    revealObserver.unobserve(entry.target);
+                  }
+                });
+              },
+              { threshold: 0.1 },
+            );
+
+            projectReveals.forEach(function (el) {
+              revealObserver.observe(el);
+            });
+          }
+
+          /* =====================================================
+       PROJECT GALLERY NAVIGATION & SYNC
+    ===================================================== */
+          const slider = document.getElementById("projectSlider");
+          const slides = Array.from(
+            projectSection.querySelectorAll(".project-slide"),
+          );
+          const dots = Array.from(
+            projectSection.querySelectorAll(".project-dot"),
+          );
+          const prevBtn = document.getElementById("prevProject");
+          const nextBtn = document.getElementById("nextProject");
+          const currentText = document.getElementById("projectCurrent");
+          const totalText = document.getElementById("projectTotal");
+          const totalProjects = slides.length;
+          let currentProject = 0;
+
+          if (totalText) {
+            totalText.textContent = String(totalProjects).padStart(2, "0");
+          }
+
+          function setActiveProject(index, shouldScroll) {
+            currentProject = (index + totalProjects) % totalProjects;
+
+            slides.forEach(function (slide, i) {
+              slide.classList.toggle("is-active", i === currentProject);
+            });
+            dots.forEach(function (dot, i) {
+              dot.classList.toggle("is-active", i === currentProject);
+            });
+
+            if (currentText) {
+              currentText.textContent = String(currentProject + 1).padStart(
+                2,
+                "0",
+              );
+            }
+
+            if (shouldScroll && slider && slides[currentProject]) {
+              const slideEl = slides[currentProject];
+              if (slider.scrollWidth > slider.clientWidth + 4) {
+                const targetLeft =
+                  slideEl.offsetLeft -
+                  (slider.clientWidth - slideEl.clientWidth) / 2;
+                slider.scrollTo({
+                  left: Math.max(0, targetLeft),
+                  behavior: prefersReducedMotion ? "auto" : "smooth",
+                });
+              }
+            }
+          }
+
+          if (prevBtn) {
+            prevBtn.addEventListener("click", function () {
+              setActiveProject(currentProject - 1, true);
+            });
+          }
+
+          if (nextBtn) {
+            nextBtn.addEventListener("click", function () {
+              setActiveProject(currentProject + 1, true);
+            });
+          }
+
+          dots.forEach(function (dot) {
+            dot.addEventListener("click", function () {
+              const idx = Number(dot.dataset.slide || 0);
+              setActiveProject(idx, true);
+            });
+          });
+
+          slides.forEach(function (slide, idx) {
+            slide.addEventListener("click", function () {
+              setActiveProject(idx, true);
+            });
+          });
+
+          /* Drag / Mousewheel Horizontal Scroll */
+          if (slider) {
+            let isDragging = false;
+            let startX = 0;
+            let scrollStart = 0;
+
+            slider.addEventListener("mousedown", function (e) {
+              if (slider.scrollWidth <= slider.clientWidth + 4) return;
+              isDragging = true;
+              startX = e.pageX - slider.offsetLeft;
+              scrollStart = slider.scrollLeft;
+            });
+
+            window.addEventListener("mouseup", function () {
+              isDragging = false;
+            });
+
+            slider.addEventListener("mousemove", function (e) {
+              if (!isDragging) return;
+              e.preventDefault();
+              const x = e.pageX - slider.offsetLeft;
+              slider.scrollLeft = scrollStart - (x - startX) * 1.4;
+            });
+          }
+
+          /* =====================================================
+       STATISTICS COUNTER ANIMATION
+    ===================================================== */
+          const counterNumbers =
+            projectSection.querySelectorAll(".counter-number");
+          const statCards = projectSection.querySelectorAll(".project-stat");
+          const statisticsEl = projectSection.querySelector(
+            ".project-statistics",
+          );
+          let countersStarted = false;
+
+          function startCounters() {
+            if (countersStarted) return;
+            countersStarted = true;
+
+            if (prefersReducedMotion) {
+              counterNumbers.forEach(function (counter) {
+                counter.textContent = String(
+                  Number(counter.dataset.target || 0),
+                );
+              });
+              return;
+            }
+
+            const duration = 2400;
+            const startTime = performance.now();
+
+            statCards.forEach(function (card) {
+              card.classList.add("is-counting");
+            });
+
+            function tick(now) {
+              const elapsed = now - startTime;
+              const progress = Math.min(elapsed / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+
+              counterNumbers.forEach(function (counter) {
+                const target = Number(counter.dataset.target || 0);
+                if (progress < 1) {
+                  counter.textContent = String(Math.floor(target * eased));
+                } else {
+                  counter.textContent = String(target);
+                }
+              });
+
+              if (progress < 1) {
+                requestAnimationFrame(tick);
+              } else {
+                statCards.forEach(function (card) {
+                  card.classList.remove("is-counting");
+                });
+              }
+            }
+
+            requestAnimationFrame(tick);
+          }
+
+          if (statisticsEl) {
+            if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+              startCounters();
+            } else {
+              const statsObserver = new IntersectionObserver(
+                function (entries) {
+                  entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                      startCounters();
+                      statsObserver.disconnect();
+                    }
+                  });
+                },
+                { threshold: 0.2, rootMargin: "0px 0px -30px 0px" },
+              );
+              statsObserver.observe(statisticsEl);
+            }
+          }
+
+          setActiveProject(0, false);
+        });
+      </script>
+    </section>
+
+    <!-- ================= CATALOGUE SECTION ================= -->
+
+    <section class="catalogue-showcase py-5" id="catalogue">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <!-- Left Content -->
+          <div class="col-lg-6 catalogue-content">
+            <div class="catalogue-label"><span></span> OUR CATALOGUE</div>
+
+            <h2 class="catalogue-title">
+              <span
+                ><span class="catalogue-title-brand">Miller lights</span>
+                catalogues collection</span
+              >
+            </h2>
+
+            <p class="catalogue-description">
+              Discover our carefully selected lighting solutions designed to
+              bring elegance, functionality and character to residential,
+              commercial and architectural spaces.
+            </p>
+
+            <div class="catalogue-features">
+              <div class="catalogue-feature">
+                <i class="fas fa-lightbulb"></i>
+                <div>
+                  <h6>Premium Lighting</h6>
+                  <p>Modern and elegant lighting solutions.</p>
+                </div>
+              </div>
+
+              <div class="catalogue-feature">
+                <i class="fas fa-layer-group"></i>
+                <div>
+                  <h6>Wide Collection</h6>
+                  <p>Explore different styles and applications.</p>
+                </div>
+              </div>
+
+              <div class="catalogue-feature">
+                <i class="fas fa-mobile-alt"></i>
+                <div>
+                  <h6>Easy to Explore</h6>
+                  <p>View our catalogue on desktop or mobile.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- View Catalogue Button -->
+            <a
+              class="btn catalogue-view-btn mt-4"
+              href="catalogue.html"
+            >
+              <i class="fas fa-book-open me-2"></i>
+              View Catalogue
+            </a>
+          </div>
+
+          <!-- Right Catalogue Card -->
+          <div class="col-lg-6">
+            <div class="catalogue-preview">
+              <div class="catalogue-glow"></div>
+
+              <div class="catalogue-icon">
+                <i class="fas fa-book"></i>
+              </div>
+
+              <h3>Lighting Catalogue</h3>
+
+              <p>
+                Discover our complete range of lighting products, collections
+                and applications.
+              </p>
+
+              <div class="catalogue-line"></div>
+
+              <small>
+                PRODUCT COLLECTION •
+                <span style="color: #04088a">DESIGN</span> • LIGHTING
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const catalogueSection = document.querySelector(
+            ".catalogue-showcase",
+          );
+
+          const catalogueContent = document.querySelector(".catalogue-content");
+
+          const cataloguePreview = document.querySelector(".catalogue-preview");
+
+          const observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  catalogueContent.style.opacity = "1";
+                  catalogueContent.style.transform = "translateX(0)";
+
+                  cataloguePreview.style.opacity = "1";
+                  cataloguePreview.style.transform = "translateX(0)";
+                }
+              });
+            },
+            {
+              threshold: 0.2,
+            },
+          );
+
+          /* Initial animation state */
+
+          catalogueContent.style.opacity = "0";
+          catalogueContent.style.transform = "translateX(-50px)";
+          catalogueContent.style.transition = "all 0.8s ease";
+
+          cataloguePreview.style.opacity = "0";
+          cataloguePreview.style.transform = "translateX(50px)";
+          cataloguePreview.style.transition = "all 0.8s ease";
+
+          observer.observe(catalogueSection);
+        });
+      </script>
+    </section>
+
+    <div class="hr-div-1">
+      <hr class="hr-div" />
+    </div>
+
+    <!-- WHY MILLER LIGHTS -->
+
+    <section class="miller-why-section" id="why-miller">
+      <div class="container">
+        <!-- Section Heading -->
+        <div class="miller-heading text-center">
+          <p class="miller-small-title">
+            ✦ THE ARCHITECTURAL
+            <span style="color: rgb(233, 138, 14)">DIFFERENCE</span>
+          </p>
+
+          <h2>WHY <span>MILLER LIGHTS</span></h2>
+
+          <p class="miller-subtitle">
+            Engineered to bridge pure artistic vision with industrial-grade
+            durability.
+          </p>
+        </div>
+
+        <!-- Feature Boxes -->
+        <div class="row g-4 mt-4">
+          <!-- Box 1 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="miller-feature-box">
+              <div class="miller-icon">
+                <i class="fas fa-crosshairs"></i>
+              </div>
+
+              <p class="feature-label">MICRO-ENGINEERED OPTICS</p>
+
+              <h3>PRECISION</h3>
+
+              <p class="feature-text">
+                Thoughtfully designed lighting solutions with cut-off beams,
+                micro-reflectors, and glare-free beam control.
+              </p>
+
+              <div class="feature-bottom">
+                <span>01 — 4.5</span>
+                <span>—</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box 2 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="miller-feature-box">
+              <div class="miller-icon">
+                <i class="fas fa-bolt"></i>
+              </div>
+
+              <p class="feature-label">HIGH OUTPUT & LONGEVITY</p>
+
+              <h3>PERFORMANCE</h3>
+
+              <p class="feature-text">
+                Reliable lighting performance for demanding spaces powered by
+                high CRI 95+ chips and advanced thermal design.
+              </p>
+
+              <div class="feature-bottom">
+                <span>02 — 4.5</span>
+                <span>—</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box 3 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="miller-feature-box">
+              <div class="miller-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+
+              <p class="feature-label">STRINGENT TESTING PROTOCOL</p>
+
+              <h3>QUALITY</h3>
+
+              <p class="feature-text">
+                Quality-focused manufacturing in controlled environments and
+                cleanroom assembly, backed by multi-stage inspection.
+              </p>
+
+              <div class="feature-bottom">
+                <span>03 — 4.5</span>
+                <span>—</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box 4 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="miller-feature-box">
+              <div class="miller-icon">
+                <i class="fas fa-wand-magic-sparkles"></i>
+              </div>
+
+              <p class="feature-label">PURPOSEFUL INTEGRATION</p>
+
+              <h3>DESIGN</h3>
+
+              <p class="feature-text">
+                Lighting solutions designed to complement architectural spaces
+                with discreetly integrating into ceilings, facades and coves.
+              </p>
+
+              <div class="feature-bottom">
+                <span>04 — 4.5</span>
+                <span>—</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const featureBoxes = document.querySelectorAll(".miller-feature-box");
+
+          const observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("show-box");
+                }
+              });
+            },
+            {
+              threshold: 0.2,
+            },
+          );
+
+          featureBoxes.forEach(function (box, index) {
+            box.style.transitionDelay = index * 0.15 + "s";
+
+            observer.observe(box);
+          });
+        });
+      </script>
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+
+    <section class="py-5 bg-white" id="faq" aria-labelledby="faq-heading">
+      <div class="container py-4" style="max-width: 920px;">
+        <div class="text-center mb-4">
+          <p class="text-uppercase fw-bold mb-2" style="color: #f5a000; letter-spacing: 0.14em; font-size: 13px;">
+            FREQUENTLY ASKED QUESTIONS
+          </p>
+          <h2 id="faq-heading" class="fw-bold" style="color: #092c82;">
+            Architectural Lighting &amp; Catalogue Guide
+          </h2>
+        </div>
+
+        <div class="accordion" id="millerFaqAccordion">
+          <div class="accordion-item border rounded-3 mb-3 overflow-hidden">
+            <h3 class="accordion-header">
+              <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne" style="color: #092c82;">
+                What are architectural lighting solutions?
+              </button>
+            </h3>
+            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#millerFaqAccordion">
+              <div class="accordion-body text-secondary">
+                Architectural lighting integrates functional illumination with building design—covering indoor ceiling and pendant fixtures, outdoor facade lighting, and linear LED strip lighting tailored to residential, hospitality, commercial, and industrial spaces.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item border rounded-3 mb-3 overflow-hidden">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo" style="color: #092c82;">
+                What is the difference between indoor and outdoor lighting?
+              </button>
+            </h3>
+            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#millerFaqAccordion">
+              <div class="accordion-body text-secondary">
+                Indoor lighting focuses on interior ambiance, task illumination, and ceiling integration (such as COB lights, surface lights, and pendants), while outdoor lighting is engineered for building facades, landscapes, and exterior environments.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item border rounded-3 mb-3 overflow-hidden">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree" style="color: #092c82;">
+                Where can LED strip lights be used?
+              </button>
+            </h3>
+            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#millerFaqAccordion">
+              <div class="accordion-body text-secondary">
+                LED strip lights are used in ceiling coves, architectural recesses, shelving, staircases, hospitality lobbies, retail displays, and linear accent installations.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item border rounded-3 mb-3 overflow-hidden">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour" style="color: #092c82;">
+                How can customers enquire about lighting products or request a catalogue?
+              </button>
+            </h3>
+            <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#millerFaqAccordion">
+              <div class="accordion-body text-secondary">
+                You can browse our <a href="catalogue/indoor-lights.html">Indoor Lights</a>, <a href="catalogue/outdoor-lights.html">Outdoor Lights</a>, and <a href="catalogue/strip-lights.html">Strip Lights</a> catalogues directly online or submit a project enquiry through our <a href="#contact">Contact Us</a> form to connect with our team via WhatsApp or email.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item border rounded-3 overflow-hidden">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faqFive" aria-expanded="false" aria-controls="faqFive" style="color: #092c82;">
+                What lighting solutions are suitable for commercial projects?
+              </button>
+            </h3>
+            <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#millerFaqAccordion">
+              <div class="accordion-body text-secondary">
+                For commercial offices, hotels, hospitals, retail spaces, and industrial facilities, Miller Lights offers indoor architectural fixtures, high-efficiency linear strip lighting, and exterior facade lighting solutions.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="contact-area py-5" id="contact">
+      <div class="container py-5">
+        <!-- Section Heading -->
+        <div class="contact-heading text-center mb-5">
+          <div class="contact-label">
+            <span></span> GET IN TOUCH <span></span>
+          </div>
+
+          <h2>
+            Let's Create Something
+            <strong>Amazing.</strong>
+          </h2>
+
+          <p>
+            Have a project, lighting requirement or enquiry? Send us a message
+            and our team will get back to you.
+          </p>
+        </div>
+
+        <div class="row g-5 align-items-stretch">
+          <!-- LEFT SIDE -->
+
+          <div class="col-lg-5">
+            <div class="contact-intro">
+              <h3>
+                Let's Talk
+                <i class="fas fa-comments"></i>
+              </h3>
+
+              <p>
+                Whether you are planning a residential, commercial or
+                architectural project, we are here to help you find the right
+                lighting solution.
+              </p>
+
+              <!-- Contact Information -->
+
+              <div class="contact-detail">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+
+                <div>
+                  <small>CALL US</small>
+                  <h6>+91 87549 33179</h6>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+
+                <div>
+                  <small>EMAIL US</small>
+                  <h6>contact@millerlights.in</h6>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+
+                <div>
+                  <small>VISIT US</small>
+                  <h6>Our Manufacturing & Assembly Unit</h6>
+                </div>
+              </div>
+
+              <!-- Buttons -->
+
+              <div class="contact-buttons mt-4">
+                <a
+                  href="https://wa.me/918754933179"
+                  target="_blank"
+                  class="whatsapp-contact"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  WhatsApp Us
+                </a>
+
+                <!-- <a href="#catalogue"
+                           class="catalogue-contact">
+
+                            <i class="fas fa-book-open"></i>
+                            View Catalogue
+
+                        </a> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE FORM -->
+
+          <div class="col-lg-7">
+            <div class="contact-form-box">
+              <div class="form-top">
+                <h3>Send an Enquiry</h3>
+
+                <p>
+                  Fill in the details below and we'll get in touch with you.
+                </p>
+              </div>
+
+              <form id="enquiryForm" novalidate>
+                <div class="row g-4">
+                  <!-- Name -->
+
+                  <div class="col-md-6">
+                    <label for="visitorName"> Your Name </label>
+
+                    <input
+                      type="text"
+                      id="visitorName"
+                      class="form-control"
+                      placeholder="Enter your name"
+                      required
+                    />
+
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <!-- Email -->
+
+                  <div class="col-md-6">
+                    <label for="visitorEmail"> Email Address </label>
+
+                    <input
+                      type="email"
+                      id="visitorEmail"
+                      class="form-control"
+                      placeholder="Enter your email"
+                    />
+
+                    <div class="invalid-feedback">
+                      Please enter a valid email.
+                    </div>
+                  </div>
+
+                  <!-- Phone -->
+
+                  <div class="col-md-6">
+                    <label for="visitorPhone"> Phone Number </label>
+
+                    <input
+                      type="tel"
+                      id="visitorPhone"
+                      class="form-control"
+                      placeholder="Enter phone number"
+                      maxlength="10"
+                      required
+                    />
+
+                    <div class="invalid-feedback">
+                      Enter a valid 10-digit phone number.
+                    </div>
+                  </div>
+
+                  <!-- Purpose -->
+
+                  <div class="col-md-6">
+                    <label for="visitorPurpose"> Purpose / Enquiry </label>
+
+                    <select id="visitorPurpose" class="form-select">
+                      <option value="">Select enquiry</option>
+
+                      <option>Price Enquiry</option>
+
+                      <option>Product Enquiry</option>
+
+                      <option>Others</option>
+                    </select>
+
+                    <div class="invalid-feedback">
+                      Please select an enquiry type.
+                    </div>
+                  </div>
+
+                  <!-- Message -->
+
+                  <div class="col-12">
+                    <label for="visitorMessage"> Message </label>
+
+                    <textarea
+                      id="visitorMessage"
+                      class="form-control"
+                      rows="4"
+                      placeholder="Tell us about your requirement..."
+                    ></textarea>
+
+                    <div class="invalid-feedback">
+                      Please enter your enquiry.
+                    </div>
+                  </div>
+
+                  <!-- Submit -->
+
+                  <div class="col-12">
+                    <button type="submit" class="contact-submit">
+                      Send Enquiry
+                      <i class="fas fa-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <!-- Message -->
+
+              <div id="formMessage" class="form-message"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const contactSection = document.querySelector(".contact-area");
+
+          const contactIntro = document.querySelector(".contact-intro");
+
+          const contactForm = document.querySelector(".contact-form-box");
+
+          /* Initial Animation */
+
+          contactIntro.style.opacity = "0";
+          contactIntro.style.transform = "translateX(-50px)";
+          contactIntro.style.transition = "all 0.8s ease";
+
+          contactForm.style.opacity = "0";
+          contactForm.style.transform = "translateX(50px)";
+          contactForm.style.transition = "all 0.8s ease";
+
+          /* Scroll Animation */
+
+          const observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  contactIntro.style.opacity = "1";
+                  contactIntro.style.transform = "translateX(0)";
+
+                  contactForm.style.opacity = "1";
+                  contactForm.style.transform = "translateX(0)";
+                }
+              });
+            },
+            {
+              threshold: 0.2,
+            },
+          );
+
+          observer.observe(contactSection);
+
+          /* ================= FORM VALIDATION & WHATSAPP CLICK-TO-CHAT ================= */
+
+          const form = document.getElementById("enquiryForm");
+
+          const message = document.getElementById("formMessage");
+          const whatsappBusinessNumber = "918754933179";
+          let isSubmitting = false;
+
+          form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            event.stopPropagation();
+
+            if (isSubmitting) {
+              return;
+            }
+
+            const name = document.getElementById("visitorName");
+
+            const email = document.getElementById("visitorEmail");
+
+            const phone = document.getElementById("visitorPhone");
+
+            const phoneFeedback = phone.nextElementSibling;
+
+            const purpose = document.getElementById("visitorPurpose");
+
+            const enquiry = document.getElementById("visitorMessage");
+
+            /* Phone validation */
+
+            const phonePattern = /^[6-9][0-9]{9}$/;
+
+            let valid = true;
+
+            if (name.value.trim() === "") {
+              name.classList.add("is-invalid");
+              valid = false;
+            } else {
+              name.classList.remove("is-invalid");
+            }
+
+            if (email.value.trim() !== "" && !email.validity.valid) {
+              email.classList.add("is-invalid");
+              valid = false;
+            } else {
+              email.classList.remove("is-invalid");
+            }
+
+            if (!phonePattern.test(phone.value.trim())) {
+              phone.classList.add("is-invalid");
+              phoneFeedback.textContent =
+                phone.value.trim() === ""
+                  ? "Please enter your phone number."
+                  : "Enter a valid 10-digit phone number.";
+              valid = false;
+            } else {
+              phone.classList.remove("is-invalid");
+              phoneFeedback.textContent =
+                "Enter a valid 10-digit phone number.";
+            }
+
+            if (!valid) {
+              message.className = "form-message error";
+
+              message.textContent =
+                "Please check the highlighted fields and try again.";
+
+              return;
+            }
+
+            const emailValue = email.value.trim();
+            const purposeValue = purpose.value.trim();
+            const enquiryValue = enquiry.value.trim();
+            const whatsappMessage = [
+              "Hello Miller Lights,",
+              "",
+              "I would like to make an enquiry.",
+              "",
+              `Customer Name: ${name.value.trim()}`,
+              `Phone Number: +91 ${phone.value.trim()}`,
+              emailValue ? `Email Address: ${emailValue}` : null,
+              purposeValue ? `Purpose: ${purposeValue}` : null,
+              enquiryValue ? `Message: ${enquiryValue}` : null,
+              "",
+              "Please contact me regarding my enquiry.",
+              "",
+              "Thank you.",
+            ]
+              .filter((line) => line !== null)
+              .join("\n");
+
+            isSubmitting = true;
+            window.location.href =
+              `https://wa.me/${whatsappBusinessNumber}?text=` +
+              encodeURIComponent(whatsappMessage);
+          });
+        });
+      </script>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="miller-footer">
+      <div class="container">
+        <div class="row gy-5">
+          <!-- Company -->
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand">
+              <h2>MILLER <span>LIGHTS</span></h2>
+
+              <p class="footer-tagline">ARCHITECTURE LIGHTING</p>
+            </div>
+
+            <p class="footer-description">
+              Thoughtfully designed lighting solutions for modern residential,
+              commercial and architectural spaces.
+            </p>
+
+            <a href="#contact" class="footer-cta">
+              Let's Work Together
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-lg-2 col-md-6">
+            <h5 class="footer-title">QUICK LINKS</h5>
+
+            <ul class="footer-links">
+              <li>
+                <a href="#home">Home</a>
+              </li>
+
+              <li>
+                <a href="#about">About Us</a>
+              </li>
+
+              <li>
+                <a href="#project">Projects</a>
+              </li>
+
+              <li>
+                <a href="#catalogue">Catalogue</a>
+              </li>
+
+              <li>
+                <a href="#contact">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-title">LIGHTING</h5>
+
+            <ul class="footer-links">
+              <li>
+                <a href="catalogue.html"> Lighting Catalogue </a>
+              </li>
+
+              <li>
+                <a href="catalogue/indoor-lights.html"> Indoor Lights </a>
+              </li>
+
+              <li>
+                <a href="catalogue/outdoor-lights.html"> Outdoor Lights </a>
+              </li>
+
+              <li>
+                <a href="catalogue/strip-lights.html"> Strip Lights </a>
+              </li>
+
+              <li>
+                <a href="#contact"> Project Enquiry </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-lg-3 col-md-6">
+            <h5 class="footer-title">CONTACT</h5>
+
+            <div class="footer-contact">
+              <p>
+                <i class="fas fa-phone"></i>
+                <a href="tel:+918754933179"> +91 87549 33179 </a>
+              </p>
+
+              <p>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:contact@millerlights.in"> contact@millerlights.in </a>
+              </p>
+
+              <p>
+                <i class="fas fa-industry"></i>
+                Assembly Unit — Tiruppur
+              </p>
+            </div>
+
+            <!-- Social Icons -->
+
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a href="#" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a
+                href="https://wa.me/918754933179"
+                target="_blank"
+                aria-label="WhatsApp"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+          <p>© 2026 Miller Lights. All Rights Reserved.</p>
+
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+
+            <a href="#">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const footerItems = document.querySelectorAll(
+            ".miller-footer .col-lg-4, .miller-footer .col-lg-2, .miller-footer .col-lg-3",
+          );
+
+          const footerObserver = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.style.opacity = "1";
+                  entry.target.style.transform = "translateY(0)";
+                }
+              });
+            },
+            {
+              threshold: 0.15,
+            },
+          );
+
+          footerItems.forEach(function (item) {
+            item.style.opacity = "0";
+            item.style.transform = "translateY(25px)";
+            item.style.transition = "all 0.7s ease";
+
+            footerObserver.observe(item);
+          });
+        });
+      </script>
+    </footer>
+
+    <div
+      id="catalogue-selection-overlay"
+      class="catalogue-selection-overlay"
+      aria-hidden="true"
+      aria-modal="true"
+      aria-label="Miller Lights Catalogue Selection"
+      role="dialog"
+      hidden
+    >
+      <iframe
+        id="catalogue-selection-frame"
+        title="Miller Lights Catalogue Selection"
+        src="about:blank"
+      ></iframe>
+    </div>
+
+    <script>
+      (function () {
+        const catalogueLink = document.querySelector(".catalogue-view-btn");
+        const overlay = document.getElementById(
+          "catalogue-selection-overlay",
+        );
+        const frame = document.getElementById("catalogue-selection-frame");
+        let isOpen = false;
+        let previousBodyOverflow = "";
+
+        function showCatalogueSelection(pushHistory) {
+          if (isOpen) return;
+
+          isOpen = true;
+          previousBodyOverflow = document.body.style.overflow;
+          document.body.style.overflow = "hidden";
+          overlay.hidden = false;
+          overlay.setAttribute("aria-hidden", "false");
+
+          if (pushHistory) {
+            const state = Object.assign({}, window.history.state || {}, {
+              catalogueSelectionOverlay: true,
+            });
+            window.history.pushState(state, "", window.location.href);
+          }
+
+          frame.src = "catalogue.html";
+        }
+
+        function hideCatalogueSelection(restoreHistory) {
+          if (!isOpen) return;
+
+          isOpen = false;
+          overlay.hidden = true;
+          overlay.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = previousBodyOverflow;
+          catalogueLink.focus({ preventScroll: true });
+
+          if (
+            restoreHistory &&
+            window.history.state &&
+            window.history.state.catalogueSelectionOverlay
+          ) {
+            window.history.back();
+          }
+        }
+
+        catalogueLink.addEventListener("click", function (event) {
+          event.preventDefault();
+          showCatalogueSelection(true);
+        });
+
+        frame.addEventListener("load", function () {
+          if (isOpen) frame.focus();
+        });
+
+        window.addEventListener("message", function (event) {
+          if (
+            event.origin !== window.location.origin ||
+            event.source !== frame.contentWindow ||
+            !event.data ||
+            event.data.type !== "miller-lights-catalogue-back"
+          ) {
+            return;
+          }
+
+          hideCatalogueSelection(true);
+        });
+
+        window.addEventListener("popstate", function (event) {
+          if (event.state && event.state.catalogueSelectionOverlay) {
+            showCatalogueSelection(false);
+          } else {
+            hideCatalogueSelection(false);
+          }
+        });
+      })();
+    </script>
+
+    <script>
+      (function () {
+        const loader = document.getElementById("miller-loader");
+        const progressFill = document.getElementById("loader-progress");
+        const nativeProgress = document.getElementById(
+          "loader-native-progress",
+        );
+        const status = document.getElementById("loader-status");
+        const srStatus = document.getElementById("loader-sr-status");
+
+        if (!loader || !progressFill || !status) {
+          return;
+        }
+
+        const reducedMotion = Boolean(
+          window.matchMedia &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+        );
+
+        const LOADING_DURATION_MS = 2500;
+        const DELIVER_BEAT_MS = 0;
+        const ILLUMINATE_HOLD_MS = 1000;
+        const FADE_DURATION_MS = reducedMotion ? 120 : 280;
+
+        document.documentElement.style.overflow = "hidden";
+
+        const requiredAssets = [
+          "Assets/surface-light.png",
+          "Assets/miller-logo.png",
+        ];
+
+        let assetsReady = false;
+        let documentReady = document.readyState === "complete";
+        let phase = "loading";
+        let lastShownPct = -1;
+        let announcedHalf = false;
+        let rafId = null;
+        let deliverTimerId = null;
+        let illumTimerId = null;
+        let removeTimerId = null;
+        const startTime = performance.now();
+
+        function preloadImage(source) {
+          return new Promise(function (resolve) {
+            const image = new Image();
+            image.onload = function () {
+              if (typeof image.decode === "function") {
+                image.decode().then(resolve, resolve);
+              } else {
+                resolve();
+              }
+            };
+            image.onerror = resolve;
+            image.src = source;
+          });
+        }
+
+        function applyProgress(fraction) {
+          const clampedFraction = Math.max(0, Math.min(1, fraction));
+          const pct = Math.min(100, Math.floor(clampedFraction * 100));
+          const widthPct = (clampedFraction * 100).toFixed(2) + "%";
+
+          progressFill.style.width = widthPct;
+          loader.style.setProperty("--ml-progress", clampedFraction.toFixed(4));
+
+          if (pct !== lastShownPct) {
+            lastShownPct = pct;
+            status.textContent = "LOADING... " + pct + "%";
+
+            if (nativeProgress) {
+              nativeProgress.value = pct;
+            }
+            if (srStatus) {
+              if (pct >= 50 && !announcedHalf && pct < 100) {
+                announcedHalf = true;
+                srStatus.textContent = "Loading Miller Lights, 50 percent";
+              } else if (pct === 100) {
+                srStatus.textContent = "Miller Lights loaded";
+              }
+            }
+          }
+        }
+
+        function stopProgressLoop() {
+          if (rafId !== null) {
+            window.cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+        }
+
+        function startDeliveryAndReveal() {
+          if (phase !== "loading") {
+            return;
+          }
+          phase = "delivering";
+          stopProgressLoop();
+          applyProgress(1);
+
+          window.requestAnimationFrame(function () {
+            if (phase !== "delivering") {
+              return;
+            }
+            loader.dataset.state = "delivering";
+            loader.classList.add("is-delivering");
+
+            deliverTimerId = window.setTimeout(
+              startIllumination,
+              DELIVER_BEAT_MS,
+            );
+          });
+        }
+
+        function startIllumination() {
+          if (phase !== "delivering") {
+            return;
+          }
+          phase = "illuminating";
+          deliverTimerId = null;
+          loader.dataset.state = "illuminating";
+          loader.classList.add("is-illuminating");
+
+          illumTimerId = window.setTimeout(completeLoader, ILLUMINATE_HOLD_MS);
+        }
+
+        function completeLoader() {
+          if (phase === "complete") {
+            return;
+          }
+          phase = "complete";
+          stopProgressLoop();
+
+          if (deliverTimerId !== null) {
+            window.clearTimeout(deliverTimerId);
+            deliverTimerId = null;
+          }
+          if (illumTimerId !== null) {
+            window.clearTimeout(illumTimerId);
+            illumTimerId = null;
+          }
+
+          loader.dataset.state = "complete";
+          loader.classList.add("is-dismissing");
+          loader.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("loader-active");
+          document.documentElement.style.overflow = "";
+
+          removeTimerId = window.setTimeout(function () {
+            removeTimerId = null;
+            loader.remove();
+          }, FADE_DURATION_MS);
+        }
+
+        function tick(now) {
+          if (phase !== "loading") {
+            return;
+          }
+
+          const elapsed = now - startTime;
+          const timeFraction = Math.min(elapsed / LOADING_DURATION_MS, 1);
+
+          if (timeFraction < 1) {
+            applyProgress(Math.min(0.99, timeFraction));
+            rafId = window.requestAnimationFrame(tick);
+            return;
+          }
+
+          if (assetsReady && documentReady) {
+            startDeliveryAndReveal();
+            return;
+          }
+
+          applyProgress(0.99);
+          rafId = window.requestAnimationFrame(tick);
+        }
+
+        function onLoad() {
+          documentReady = true;
+        }
+
+        loader.dataset.state = "loading";
+        applyProgress(0);
+
+        Promise.all(requiredAssets.map(preloadImage)).then(function () {
+          assetsReady = true;
+        });
+
+        if (!documentReady) {
+          window.addEventListener("load", onLoad, { once: true });
+        }
+
+        rafId = window.requestAnimationFrame(tick);
+      })();
+    </script>
+  <!-- Bootstrap JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

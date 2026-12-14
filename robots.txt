@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /api/
+Disallow: /node_modules/
+
+Sitemap: https://millerlights.in/sitemap.xml
